@@ -1,0 +1,46 @@
+HammerForgeAI Proprietary License
+Version 1.0
+
+Copyright (c) 2026 HammerForgeAI. All rights reserved.
+
+This repository, including all source code, configuration, documentation,
+prompts, assets and other material authored by HammerForgeAI in it (together,
+the "HammerForgeAI Work"), is proprietary and confidential. It is not open
+source.
+
+1. NO LICENSE GRANTED
+
+No license or right, express or implied, is granted to any person or entity to
+copy, reproduce, modify, translate, adapt, publish, distribute, sublicense,
+sell, lease, lend, host for third parties, or otherwise use the HammerForgeAI
+Work, in whole or in part, in any form, without the prior written permission of
+HammerForgeAI.
+
+2. UPSTREAM AND THIRD-PARTY MATERIAL
+
+This repository may incorporate material from third parties, including
+open-source projects from which it was forked or which it patches, vendors or
+links against. That material remains governed solely by its own license and
+copyright, which are reproduced in the licenses/ directory and in
+THIRD_PARTY.md. This license does not modify, limit or supersede those terms,
+and grants no right in that material beyond what its own license grants. This
+license applies only to the HammerForgeAI Work.
+
+3. CONTRIBUTIONS
+
+Unless agreed otherwise in writing, any contribution made to this repository
+becomes part of the HammerForgeAI Work and is licensed to HammerForgeAI under
+this license.
+
+4. NO WARRANTY
+
+THE HAMMERFORGEAI WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL HAMMERFORGEAI BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE HAMMERFORGEAI WORK OR ITS USE.
+
+5. TERMINATION
+
+Any permission granted by HammerForgeAI in writing terminates automatically on
+breach of its terms.
